@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: hsl(216, 68%, 58%);
+    color: #263238;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #42c8da;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo h2 {
+    font-size: 23px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+
+.container {
+    width: 84%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+
+.welcome {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+
+section {
+    margin-bottom: 45px;
+    scroll-margin-top: 20px;
+}
+
+.section-title {
+    margin-bottom: 20px;
+}
+
+.section-title h2 {
+    color: #172554;
+    font-size: 23px;
+}
+
+.section-title p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+.student-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.student-info div {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #3b82f6;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.student-info span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.student-info h3 {
+    color: #172554;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.card {
+    padding: 25px 20px;
+    border-radius: 12px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    font-size: 14px;
+    min-height: 42px;
+}
+
+.card h1 {
+    font-size: 35px;
+    margin: 8px 0;
+}
+
+.card p {
+    font-size: 12px;
+}
+
+.blue {
+    background-color: #9e3684;
+}
+
+.purple {
+    background-color: #9b73e0;
+}
+
+.orange {
+    background-color: #64b8df;
+}
+
+.green {
+    background-color: #4cc97a;
+}
+
+
+.table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+thead {
+    background-color: #172554;
+    color: white;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background-color: #eff6ff;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+.announcement-list {
+    display: grid;
+    gap: 15px;
+}
+
+.announcement {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 5px solid #3b82f6;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.announcement h3 {
+    color: #172554;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.announcement p {
+    color: #475569;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.announcement small {
+    color: #64748b;
+}
+
+
+.task-list {
+    display: grid;
+    gap: 12px;
+}
+
+.task {
+    background: white;
+    padding: 18px 22px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.task h3 {
+    font-size: 15px;
+    color: #172554;
+}
+
+.task p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.pending {
+    color: #c2410c;
+    background-color: #ffedd5;
+}
+
+.completed {
+    color: #15803d;
+    background-color: #dcfce7;
+}
+
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 50px;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .student-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .student-info {
+        grid-template-columns: 1fr;
+    }
+
+    .task {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
